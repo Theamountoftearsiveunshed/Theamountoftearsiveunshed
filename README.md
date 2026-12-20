@@ -40,8 +40,15 @@
 </p>
 <br>
 
- <div align=right>
+ <p align=right>
 <img alt="Static Badge" src="https://img.shields.io/badge/Dreamers-1111-lavender?style=flat&labelColor=%238962A2">
 <br>
 <br> 
 <img src=Untitled13_20261012203944.png>
+ </p>
+<br>
+<br>
+
+<details> <summary> <p align=center> $\color{#6B3A91}{\textsf{Nominations.ᐟ}}$ </summary>
+
+wip ok..? I’ll work on this soon..
