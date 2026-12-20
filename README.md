@@ -52,8 +52,6 @@
 <details> <summary> <p align=center> $\color{#6B3A91}{\textsf{Nominations.ᐟ}}$ </summary>
 
 <p align="center">
-  <img src="IMG_1731.jpeg" alt="Centered Image" width="190.5">
-  <img src="IMG_1754.jpeg" alt="Centered Image" width="190.5">
     <img src="IMG_1730.jpeg" alt="Centered Image" width="128.5%">  
   ——
   <img src="IMG_1753.jpeg" alt="Centered Image" width="128.5%">
