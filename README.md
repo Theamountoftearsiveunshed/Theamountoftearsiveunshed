@@ -55,5 +55,6 @@
   <img src="IMG_1731.jpeg" alt="Centered Image" width="125.5%">
   <img src="IMG_1754.jpeg" alt="Centered Image" width="178%">
     <img src="IMG_1730.jpeg" alt="Centered Image" width="120.5%">
+  
   ——
 </p>
