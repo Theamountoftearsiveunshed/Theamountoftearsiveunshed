@@ -50,7 +50,8 @@
   <img src="IMG_1753.jpeg" alt="Centered Image" width="128.5%">
   <img src="IMG_1382.jpeg" alt="Centered Image" width="128.5%">
   <img src="IMG_1366.jpeg" alt="Centered Image" width="128.5%">
-
+  <img src="IMG_1859.jpeg" alt="Centered Image" width="128.5%">
+  
 </details>
 
 </p>
